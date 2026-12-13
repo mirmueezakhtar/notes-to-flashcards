@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notes-to-flashcards"
+version = "1.0.0"
+description = "Turn markdown notes (Q/A, term :: definition, cloze) into Anki decks, Anki CSV and Quizlet imports"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mir Mueez Akhtar" }]
+keywords = ["anki", "flashcards", "quizlet", "markdown", "obsidian", "spaced repetition", "study"]
+
+[project.optional-dependencies]
+anki = ["genanki>=0.13"]
+
+[project.urls]
+Homepage = "https://github.com/mirmueezakhtar/notes-to-flashcards"
+
+[project.scripts]
+notes-to-flashcards = "notes_to_flashcards.cli:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
